@@ -1,6 +1,6 @@
 This project contains both the software and RTL design for doing quantized linear model training, presented in our FCCM'17 paper "FPGA-accelerated Dense Linear Machine Learning: A Precision-Convergence Trade-off".
 
-Visit http://zip.ml for more information!
+Visit http://zip.ml for more information on ZipML!
 
 ## Systems Requirements
 * Intel Xeon+FPGA (Version 1)
